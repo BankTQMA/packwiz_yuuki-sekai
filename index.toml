@@ -96,6 +96,11 @@ hash = "8ef7d55010287b46fce10e263cccf91fa345a1272428f9c74557060c5a21f735"
 metafile = true
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "62f164a7b7c8731436389dc1855862d1eb1fa73fd76407b0fb8d129b7b6f00a9"
 metafile = true
