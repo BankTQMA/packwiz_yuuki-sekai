@@ -41,6 +41,11 @@ hash = "085897055602aa3f1ea2116f342120c2c4714604b0f06ce7e92dd314e1c71c02"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "af8e11f163c87aa903a90472e0140e888567ab3e9c556b67dd2172c852feaf15"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "ca7e831562de1a2207be9a1a6eee3821d766ee72679700ce4bd4ca78c6102786"
 metafile = true
