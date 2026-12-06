@@ -161,6 +161,11 @@ hash = "bc4e69ae629bc37b8867265468f6f35392cf6b99e8c705ed2b8a020b02ebd379"
 metafile = true
 
 [[files]]
+file = "mods/punchy-fpa.pw.toml"
+hash = "3d9a39dc07a93cadad43f971edf2a4c2b96958e764dec0aee1422c676c8fdd02"
+metafile = true
+
+[[files]]
 file = "mods/refined-storage-jei-integration.pw.toml"
 hash = "dc9ddff01f1ba73066b63ba6d5e35ee83a969ce00ef2c4e0806fff9b74b3b36d"
 metafile = true
