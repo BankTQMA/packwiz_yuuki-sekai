@@ -91,6 +91,16 @@ hash = "6dbce19672448310d6d6a15f68bd77d6dab1fc656732e0a7d8eb63309d073210"
 metafile = true
 
 [[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "653a2dfcb728d7c301f179b4ee7a9ef2eb397d5836e4db26decf5aa377d23279"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "34d75daff8b8260780d97bbc2dc545739399df1d5ac304eeb2f80e23354cf3af"
+metafile = true
+
+[[files]]
 file = "mods/large-fluid-tank.pw.toml"
 hash = "2ac9a5544929e92cc94513072a343ceace5aa1b697556858835e64155b9f01cd"
 metafile = true
@@ -213,9 +223,4 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
-metafile = true
-
-[[files]]
-file = "mods/zoomify.pw.toml"
-hash = "fb253ea8917107392ccd80685bd04afeb7ca1d82a81118d1821df30f4aa750c8"
 metafile = true
