@@ -241,6 +241,11 @@ hash = "437f142da53062e81dd84c796594e075d0993e88bd31e5b63232acd42bc4f39f"
 metafile = true
 
 [[files]]
+file = "mods/uncraft-everything.pw.toml"
+hash = "aa7dc2dd4c718ec9f25d1b2d05b73154adade4f95d527c740b307c1a5dc20472"
+metafile = true
+
+[[files]]
 file = "mods/vics-point-blank.pw.toml"
 hash = "17c90475aaac58155ae27ec6016dd3a56eed56d2b032c46046513743ded7bdfc"
 metafile = true

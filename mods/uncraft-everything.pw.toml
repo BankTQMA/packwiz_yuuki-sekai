@@ -1,0 +1,13 @@
+name = "Uncraft Everything"
+filename = "uncrafteverything-1.9.2+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9cz66Qto/versions/nqWuHabu/uncrafteverything-1.9.2%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "d4ea02d67e35bbe0980cfe2d207d5d903ff1bfa00d9fca63ae6251ddc5709ca80aa900ba397c91521f7883cd9a7e515789c12f1455013c028e6a4b0d7da78644"
+
+[update]
+[update.modrinth]
+mod-id = "9cz66Qto"
+version = "nqWuHabu"
