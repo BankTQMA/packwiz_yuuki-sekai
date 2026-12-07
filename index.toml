@@ -246,6 +246,16 @@ hash = "aa7dc2dd4c718ec9f25d1b2d05b73154adade4f95d527c740b307c1a5dc20472"
 metafile = true
 
 [[files]]
+file = "mods/veinminer-client.pw.toml"
+hash = "ca51ec8502277415b5e7450aaf4afdc706a7d06ffa8124ee628a7c532714e36a"
+metafile = true
+
+[[files]]
+file = "mods/veinminer.pw.toml"
+hash = "403f4eb9321fc24869871a3c20db433f8e009e26ef91afb59c618bb720f932ee"
+metafile = true
+
+[[files]]
 file = "mods/vics-point-blank.pw.toml"
 hash = "17c90475aaac58155ae27ec6016dd3a56eed56d2b032c46046513743ded7bdfc"
 metafile = true
